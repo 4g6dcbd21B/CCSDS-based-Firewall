@@ -1,0 +1,5 @@
+# Regenerable script outputs — the paper's committed figures live in the repo root.
+# Each generator writes fig_*.pdf next to itself here; diff against ../fig_*.pdf to verify.
+*.pdf
+*.png
+*.csv
